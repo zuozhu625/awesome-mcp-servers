@@ -241,6 +241,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Scrapezy](https://github.com/scrapezy/mcp)** - Turn websites into datasets with [Scrapezy](https://scrapezy.com)
 - **[ScreenshotMCP](https://github.com/upnorthmedia/ScreenshotMCP/)** - Capture website screenshots including full page, elements, and device specific sizes.
 - **[ScreenshotOne](https://github.com/screenshotone/mcp/)** - Render website screenshots with [ScreenshotOne](https://screenshotone.com/)
+- **[SeedVideoAPI](https://github.com/zuozhu625/seedvideo-agent-kit)** - Official MCP server for [SeedVideoAPI](https://seedvideo.space/?utm_source=awesome_mcp_wong2) — discounted pay-as-you-go AI video & native 4K image generation (Seedance 2.6, MAGI-2 1080P, Kling 4.5, PixVerse V7, Hailuo H3, Image 2.6 4K) with async polling, USDT BEP20 billing, and 100% auto-refunds.
 - **[Semgrep](https://github.com/semgrep/mcp)** - Enable AI agents to secure code with [Semgrep](https://semgrep.dev/).
 - **[Sentry](https://github.com/getsentry/sentry-mcp)** - Official MCP server for [Sentry](https://sentry.io).
 - **[SingleStore](https://github.com/singlestore-labs/mcp-server-singlestore)** - Interact with the SingleStore database platform
